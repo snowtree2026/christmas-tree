@@ -35,6 +35,7 @@ const WISH_PRESETS = [
   "愿今冬有人共看雪",
   "星河常明，所愿皆成",
   "岁岁常欢愉，年年皆胜意",
+  “冬有冬的来意，雪有雪的秘密”，平安，小钰
 ] as const;
 
 export default function Home() {
